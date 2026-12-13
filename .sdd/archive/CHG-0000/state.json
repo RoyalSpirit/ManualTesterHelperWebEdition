@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0000",
+  "state_revision": 6,
+  "phase": "completed",
+  "blocker": null,
+  "base": {
+    "baseline_id": "BASE-BOOT-0001",
+    "git_head": "9a29208a8cf5023e9f2644576ba6de532c65ee87",
+    "spec_revision": 0,
+    "spec_manifest_sha256": null
+  },
+  "review_id": "REV-BOOT-0001",
+  "approval_ids": [
+    "APR-BOOT-0001"
+  ],
+  "design_required": false,
+  "design_omission_reason": "Bootstrap records profile/gaps and selected initial requirements",
+  "validation_summary": "not_run",
+  "last_snapshot_id": "BASE-BOOT-0001",
+  "publication": {
+    "id": "PUB-CHG-0000-01",
+    "review_id": "REV-BOOT-0001",
+    "from_revision": 0,
+    "to_revision": 1,
+    "status": "committed"
+  },
+  "next_action": "Completed; propose a new change for further work",
+  "updated_at": "2026-12-12T09:47:58Z"
+}

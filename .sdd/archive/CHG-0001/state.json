@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0001",
+  "state_revision": 32,
+  "phase": "completed",
+  "blocker": null,
+  "base": {
+    "baseline_id": "BASE-0001",
+    "git_head": "9a29208a8cf5023e9f2644576ba6de532c65ee87",
+    "spec_revision": 1,
+    "spec_manifest_sha256": "192bb5fe1c50558aabaee0d32b6bd0860c55069de32da3d9a643b485b0c5361b"
+  },
+  "review_id": "REV-0002",
+  "approval_ids": [
+    "APR-0001",
+    "APR-0002"
+  ],
+  "design_required": true,
+  "design_omission_reason": null,
+  "validation_summary": "pass",
+  "last_snapshot_id": "BASE-0002",
+  "publication": {
+    "id": "PUB-CHG-0001-01",
+    "review_id": "REV-0002",
+    "from_revision": 1,
+    "to_revision": 2,
+    "status": "committed"
+  },
+  "next_action": "Completed; propose a new change for further work",
+  "updated_at": "2026-12-12T10:42:06Z"
+}

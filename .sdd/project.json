@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "scope_paths": [
+    "README.md",
+    "build.gradle",
+    "package.json",
+    "settings.gradle",
+    "src/main/java/demo/domain/Currency.java",
+    "src/main/java/demo/generators/AccountGenerator.java",
+    "src/main/java/demo/service/GeneratorService.java",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java",
+    "src/main/java/demo/web/WebEditionApplication.java",
+    "src/main/java/demo/web/ui/AccountsView.java",
+    "src/main/java/demo/web/ui/MainLayout.java"
+  ],
+  "excluded_paths": [
+    ".idea",
+    "screenshots"
+  ],
+  "capabilities": {
+    "git": {
+      "status": "available",
+      "reason": "Read-only Git root verified"
+    },
+    "bootstrap": {
+      "status": "available",
+      "reason": "Python standard library bounded discovery; optional analyzers recorded in map/index.json; project checks not run"
+    }
+  },
+  "baseline_approval_id": "APR-BOOT-0001",
+  "active_change_id": null,
+  "updated_at": "2026-12-12T10:42:06Z",
+  "approval_mode": "conversational"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "id": "BASE-0002",
+  "timestamp": "2026-12-12T10:24:38Z",
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "git_head": "9a29208a8cf5023e9f2644576ba6de532c65ee87",
+  "branch": "codex/add-currency-list",
+  "files": {
+    "README.md": "e73e4894b05ab09c26ad7b97dc7f52ac13e6c127bda19b4b4638963a3a24640c",
+    "build.gradle": "b419cd360d5a497cdd960e09e687f298b548ea453968e67eda58716e07eca75b",
+    "package.json": "1ec4a9a2dfc8ae32411d911e5e6d1af58474c2fb7d35c184120c4c236367075b",
+    "settings.gradle": "91ddafd7bd00069613cbb84e5f3fe02353d8ce10c1ee9dfcfb500480dde9c04a",
+    "src/main/java/demo/domain/Currency.java": "80e7258850d1e02db7bedcf4dd0f37dae811f58c21c11299998a33fe36de00e4",
+    "src/main/java/demo/generators/AccountGenerator.java": "7b8314d93635f10b960d18f7c4f73db2cea6c771187b1178f569afc69619ec68",
+    "src/main/java/demo/service/GeneratorService.java": "cefa29383739c03ff90ea2a45731c4e101f59b6674f18ea40c79bd8c2c072436",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java": "a446fa9e6ebe260d58d6ac6590eb13a95062706373e7179886dade54e4c6cc73",
+    "src/main/java/demo/web/WebEditionApplication.java": "c4eeed085752d4058813ec5aaf3f81bd866619c3bd9995e3080406d982861d8f",
+    "src/main/java/demo/web/ui/AccountsView.java": "fcf1cb66e60ad6b37eaedf32b82eec02500fdd44b3798d2540c9c39a1f8fde9d",
+    "src/main/java/demo/web/ui/MainLayout.java": "83c894991f73348621dded46178dd8aac9a20a6eeccd19f9fa7b1b887fae8fc9"
+  },
+  "git_status": {
+    "src/main/java/demo/domain/Currency.java": " M"
+  },
+  "index_blobs": {
+    "README.md": {
+      "mode": "100644",
+      "blob": "b147c5805ea916e4489d63b6ffedd095da1b9528"
+    },
+    "build.gradle": {
+      "mode": "100644",
+      "blob": "0543f748a182f254f6e30f3c4a45f7838722bb7a"
+    },
+    "package.json": {
+      "mode": "100644",
+      "blob": "ea41ddc385d9e10f86729e66e02f3ba603781777"
+    },
+    "settings.gradle": {
+      "mode": "100644",
+      "blob": "76a4e7fa2db77aae7f01ca70cfcfbcc9ec6ff3fa"
+    },
+    "src/main/java/demo/domain/Currency.java": {
+      "mode": "100644",
+      "blob": "ee668d94a9da8132b375387ff172525cb2e14b2a"
+    },
+    "src/main/java/demo/generators/AccountGenerator.java": {
+      "mode": "100644",
+      "blob": "a9d07403cf3457a22e2bd2298708ac4d9b0ed63a"
+    },
+    "src/main/java/demo/service/GeneratorService.java": {
+      "mode": "100644",
+      "blob": "2c05403eff6808fe428758f8caeb253922455f96"
+    },
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java": {
+      "mode": "100644",
+      "blob": "a52cc3a118999a0da611471c541fe5c727ba2af6"
+    },
+    "src/main/java/demo/web/WebEditionApplication.java": {
+      "mode": "100644",
+      "blob": "91ab9f277d2fe56ed105a0c67d64255baa13d48f"
+    },
+    "src/main/java/demo/web/ui/AccountsView.java": {
+      "mode": "100644",
+      "blob": "347072092de8929a715998342706a3b73762154a"
+    },
+    "src/main/java/demo/web/ui/MainLayout.java": {
+      "mode": "100644",
+      "blob": "a492daf97f053896d62a8fed22f96d16229068e1"
+    }
+  },
+  "excluded_paths": [
+    ".DS_Store",
+    ".agents",
+    ".aws",
+    ".azure",
+    ".boto",
+    ".bundle",
+    ".cache",
+    ".cargo",
+    ".codex",
+    ".curlrc",
+    ".docker",
+    ".dockercfg",
+    ".env",
+    ".envrc",
+    ".gem",
+    ".git",
+    ".git-credentials",
+    ".gitconfig",
+    ".gitcookies",
+    ".gnupg",
+    ".gradle",
+    ".htpasswd",
+    ".idea",
+    ".kube",
+    ".kubeconfig",
+    ".m2",
+    ".my.cnf",
+    ".mypy_cache",
+    ".netrc",
+    ".npmrc",
+    ".password-store",
+    ".pg_service.conf",
+    ".pgpass",
+    ".pypirc",
+    ".pytest_cache",
+    ".rclone.conf",
+    ".renviron",
+    ".ruff_cache",
+    ".s3cfg",
+    ".sdd",
+    ".ssh",
+    ".terraform",
+    ".terraformrc",
+    ".vault-token",
+    ".venv",
+    ".wgetrc",
+    ".yarnrc",
+    ".yarnrc.yaml",
+    ".yarnrc.yml",
+    "__MACOSX",
+    "__pycache__",
+    "_netrc",
+    "application_default_credentials.json",
+    "auth.json",
+    "credentials",
+    "credentials.json",
+    "docker-config.json",
+    "dockerconfig.json",
+    "gradle.properties",
+    "id_dsa",
+    "id_ecdsa",
+    "id_ed25519",
+    "id_rsa",
+    "kubeconfig",
+    "local.properties",
+    "node_modules",
+    "nuget.config",
+    "pip.conf",
+    "pip.ini",
+    "screenshots",
+    "secret",
+    "secrets",
+    "secrets.json",
+    "settings-security.xml",
+    "terraform.plan",
+    "terraform.rc",
+    "tfplan"
+  ],
+  "unknown_paths": []
+}

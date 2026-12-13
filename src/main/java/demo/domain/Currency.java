@@ -6,7 +6,9 @@ public enum Currency {
     EUR_978("978", "EUR"),
     CNY_156("156", "CNY"),
     KZT_398("398", "KZT"),
-    INR_356("356", "INR");
+    INR_356("356", "INR"),
+    IRR_364("364", "IRR"),
+    TJS_972("972", "TJS");
 
     private final String code;
     private final String currName;

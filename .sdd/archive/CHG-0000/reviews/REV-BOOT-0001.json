@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "REV-BOOT-0001",
+  "type": "baseline",
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0000",
+  "timestamp": "2026-12-12T09:44:16Z",
+  "files": {
+    ".sdd/project.md": "dbaee6ed62fb514990149a6663deca053b234910c654d5f14d7e1a861814f3df",
+    ".sdd/evidence.md": "8d37ef889a120dfaf829e38fd9f9ba8af4577adc1c52c1c19b983cc7a7fbdebb",
+    ".sdd/map/architecture.md": "2e3c1a70ca34c1efb9fdb634c8f661206c23b6fd4f5d90268d878ec8940015df",
+    ".sdd/changes/CHG-0000/baselines/BASE-BOOT-0001.json": "e8b0535ea49512e70bd17af0843eeaa0b2959590debacefa02e4648c21373d81"
+  },
+  "baseline_id": "BASE-BOOT-0001",
+  "proposed_spec_revision": 1,
+  "acceptance_ids": [],
+  "unresolved_issues": [],
+  "design_required": false,
+  "design_omission_reason": "Bootstrap records profile/gaps and selected initial requirements",
+  "scope": [
+    "README.md",
+    "build.gradle",
+    "package.json",
+    "settings.gradle",
+    "src/main/java/demo/domain/Currency.java",
+    "src/main/java/demo/generators/AccountGenerator.java",
+    "src/main/java/demo/service/GeneratorService.java",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java",
+    "src/main/java/demo/web/WebEditionApplication.java",
+    "src/main/java/demo/web/ui/AccountsView.java",
+    "src/main/java/demo/web/ui/MainLayout.java"
+  ],
+  "checkpoint_id": "BASE-BOOT-0001",
+  "publication_id": "PUB-CHG-0000-01",
+  "candidate_files": {
+    ".sdd/specs/manifest.json": "192bb5fe1c50558aabaee0d32b6bd0860c55069de32da3d9a643b485b0c5361b"
+  },
+  "expected_files": {
+    ".sdd/specs/manifest.json": null
+  }
+}

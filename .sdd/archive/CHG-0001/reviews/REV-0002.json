@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "REV-0002",
+  "type": "acceptance",
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0001",
+  "timestamp": "2026-12-12T10:38:38Z",
+  "files": {
+    ".sdd/changes/CHG-0001/proposal.md": "f51422e73c26e5ef4348cb745c0624b402817b66e30bbb04f778d1df8fc868f9",
+    ".sdd/changes/CHG-0001/delta.md": "256536be2cde1dc27827ddf3bbd46aae0108dbd41f520ad4d5a192af67271ec8",
+    ".sdd/changes/CHG-0001/impact.md": "fb45ccd7c002aefee455458390a6ea58e409e131e9630b0d16cd8c0620c98bf0",
+    ".sdd/changes/CHG-0001/tasks.md": "1efd7b0bf14df0d7ee9a37e5f2459d76fd22de5cb17dd72f221825bdee999181",
+    ".sdd/changes/CHG-0001/validation.md": "e2f75c1c8a4eaaf6c89b7a4dbd3e6d70c8480c8a9ee0f1e0e708b91a5b09580a",
+    ".sdd/project.md": "dbaee6ed62fb514990149a6663deca053b234910c654d5f14d7e1a861814f3df",
+    ".sdd/changes/CHG-0001/design.md": "71a798713b208206920532fb9e2677312b77ffcf5f5a3c9b748156c8c279501f",
+    ".sdd/specs/manifest.json": "192bb5fe1c50558aabaee0d32b6bd0860c55069de32da3d9a643b485b0c5361b",
+    ".sdd/evidence.md": "05418a14f8d243ca55deb1171a0b4c7cade8b5cbef072e002018a21f852c9773",
+    ".sdd/changes/CHG-0001/execution.json": "f48ece9acd8baebdbdf89ec70d456284f7fdaba59ba28ed6ceb5b658b0c9248b",
+    ".sdd/changes/CHG-0001/baselines/BASE-0001.json": "e721af1401dde0a67f061dfab477077310a86984b3c158f1444938e32c19f0f8",
+    ".sdd/changes/CHG-0001/baselines/BASE-0002.json": "9908f4689e02838c7ae914830ff302aa719244be5a03a0598ad0d0680554ffe3"
+  },
+  "baseline_id": "BASE-0001",
+  "proposed_spec_revision": 2,
+  "acceptance_ids": [
+    "AC-REQ-0001-01",
+    "AC-REQ-0001-02",
+    "AC-REQ-0001-03",
+    "AC-REQ-0001-04"
+  ],
+  "unresolved_issues": [],
+  "design_required": true,
+  "design_omission_reason": null,
+  "scope": [
+    "README.md",
+    "build.gradle",
+    "package.json",
+    "settings.gradle",
+    "src/main/java/demo/domain/Currency.java",
+    "src/main/java/demo/generators/AccountGenerator.java",
+    "src/main/java/demo/service/GeneratorService.java",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java",
+    "src/main/java/demo/web/WebEditionApplication.java",
+    "src/main/java/demo/web/ui/AccountsView.java",
+    "src/main/java/demo/web/ui/MainLayout.java"
+  ],
+  "checkpoint_id": "BASE-0002",
+  "publication_id": "PUB-CHG-0001-01",
+  "candidate_files": {
+    ".sdd/specs/correspondent-accounts.md": "cf5c40468469a5c15ee0f5f2a81ee2373f3b53dac051dae1f7f89cecafcbc234",
+    ".sdd/specs/manifest.json": "c6b7182f89586e02724dcc13fc63a6648f5d1fd9abb757dd29d2a2ab4e1a50d9"
+  },
+  "expected_files": {
+    ".sdd/specs/correspondent-accounts.md": null,
+    ".sdd/specs/manifest.json": "192bb5fe1c50558aabaee0d32b6bd0860c55069de32da3d9a643b485b0c5361b"
+  }
+}
