@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "APR-BOOT-0001",
+  "type": "baseline",
+  "review_id": "REV-BOOT-0001",
+  "review_sha256": "2d98fbcea714388648a8eeff429c90c1932a646ec03f50647231050ccc675c87",
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0000",
+  "actor": "Пользователь",
+  "recorded_by": "Codex",
+  "timestamp": "2026-12-12T09:47:55Z",
+  "decision": "approved",
+  "user_statement": "**Подтверждаю Bootstrap CHG-0000**",
+  "scope": [
+    "README.md",
+    "build.gradle",
+    "package.json",
+    "settings.gradle",
+    "src/main/java/demo/domain/Currency.java",
+    "src/main/java/demo/generators/AccountGenerator.java",
+    "src/main/java/demo/service/GeneratorService.java",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java",
+    "src/main/java/demo/web/WebEditionApplication.java",
+    "src/main/java/demo/web/ui/AccountsView.java",
+    "src/main/java/demo/web/ui/MainLayout.java"
+  ],
+  "capture_method": "conversational",
+  "conversation": {
+    "actor": "Пользователь",
+    "user_statement": "**Подтверждаю Bootstrap CHG-0000**",
+    "message_ref": "Текущий диалог, ответ пользователя непосредственно после показа baseline review REV-BOOT-0001: «Подтверждаю Bootstrap CHG-0000».",
+    "origin": "user",
+    "decision": "approved",
+    "explicit": true,
+    "review_id": "REV-BOOT-0001",
+    "review_sha256": "2d98fbcea714388648a8eeff429c90c1932a646ec03f50647231050ccc675c87"
+  }
+}

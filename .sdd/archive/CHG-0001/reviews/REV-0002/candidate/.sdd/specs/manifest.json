@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "spec_revision": 2,
+  "files": {
+    ".sdd/specs/correspondent-accounts.md": "cf5c40468469a5c15ee0f5f2a81ee2373f3b53dac051dae1f7f89cecafcbc234"
+  },
+  "completion_id": "PUB-CHG-0001-01",
+  "approval_id": "APR-0002"
+}

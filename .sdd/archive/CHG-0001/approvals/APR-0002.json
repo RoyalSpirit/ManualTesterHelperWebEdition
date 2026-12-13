@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "APR-0002",
+  "type": "acceptance",
+  "review_id": "REV-0002",
+  "review_sha256": "cc493ebebe6d12abed7acad716ffbe8674f15fe3c359f344c45e465de9c08533",
+  "project_id": "a297c1ba-18fb-4b71-8a38-ec7f6337a129",
+  "change_id": "CHG-0001",
+  "actor": "Пользователь",
+  "recorded_by": "Codex",
+  "timestamp": "2026-12-12T10:42:00Z",
+  "decision": "approved",
+  "user_statement": "**Принимаю результат CHG-0001 по REV-0002**",
+  "scope": [
+    "README.md",
+    "build.gradle",
+    "package.json",
+    "settings.gradle",
+    "src/main/java/demo/domain/Currency.java",
+    "src/main/java/demo/generators/AccountGenerator.java",
+    "src/main/java/demo/service/GeneratorService.java",
+    "src/main/java/demo/service/impl/DefaultGeneratorService.java",
+    "src/main/java/demo/web/WebEditionApplication.java",
+    "src/main/java/demo/web/ui/AccountsView.java",
+    "src/main/java/demo/web/ui/MainLayout.java"
+  ],
+  "capture_method": "conversational",
+  "conversation": {
+    "actor": "Пользователь",
+    "user_statement": "**Принимаю результат CHG-0001 по REV-0002**",
+    "message_ref": "Текущий диалог Codex, сообщение пользователя сразу после представления REV-0002 с явной приёмкой результата CHG-0001.",
+    "origin": "user",
+    "decision": "approved",
+    "explicit": true,
+    "review_id": "REV-0002",
+    "review_sha256": "cc493ebebe6d12abed7acad716ffbe8674f15fe3c359f344c45e465de9c08533"
+  }
+}
